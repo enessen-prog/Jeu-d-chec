@@ -235,6 +235,8 @@ class IhmEchec:
         self.update_history_list()  # Réinitialisation de l'historique
         self.update_board()
         self.current_turn = "Blanc"
+        self.recommandations_blanc = 3  # Initialiser à 3 pour chaque joueur
+        self.recommandations_noir = 3
 
     def recommander_coups(self):
         """
